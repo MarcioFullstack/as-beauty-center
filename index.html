@@ -23,6 +23,7 @@ h2{font-size:clamp(26px,5vw,38px);margin-bottom:12px}
 .btn:active{transform:scale(.97)}
 .btn-rose{background:linear-gradient(135deg,var(--rose),var(--rose2));color:#fff;box-shadow:0 8px 22px -8px var(--rose2)}
 .btn-wa{background:var(--wa);color:#fff}
+.btn-ig{background:linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888);color:#fff}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -67,6 +68,7 @@ h2{font-size:clamp(26px,5vw,38px);margin-bottom:12px}
     <div class="cta">
       <a class="btn btn-rose" href="#randevu" data-t="cta1"></a>
       <a class="btn btn-wa" href="https://wa.me/994707109080" target="_blank" rel="noopener" data-t="cta2"></a>
+      <a class="btn btn-ig" href="https://instagram.com/as_beauty_center" target="_blank" rel="noopener">📸 @as_beauty_center</a>
     </div>
     <div class="stats">
       <div><b>11,3 mil</b><span data-t="s1"></span></div>
@@ -103,6 +105,21 @@ h2{font-size:clamp(26px,5vw,38px);margin-bottom:12px}
         <div class="price">150 AZN<s>200 AZN</s></div>
         <a class="btn" href="#randevu" data-pick="o2h" data-t="o2b"></a>
       </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ig{border-radius:26px;padding:28px;color:#fff;background:linear-gradient(135deg,#f09433,#dc2743 50%,#bc1888);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.ig h2{margin:0 0 6px;font-size:clamp(22px,4.5vw,30px)}
+.ig p{opacity:.92;max-width:460px}
+.ig .btn{background:#fff;color:#bc1888}
+</style>
+<section style="padding:20px 0">
+  <div class="wrap">
+    <div class="ig">
+      <div><h2 data-t="igH"></h2><p data-t="igP"></p></div>
+      <a class="btn" href="https://instagram.com/as_beauty_center" target="_blank" rel="noopener" data-t="igB"></a>
     </div>
   </div>
 </section>
@@ -223,6 +240,7 @@ footer a{color:var(--rose);font-weight:600}
   </div>
 </footer>
 <a class="float" href="https://wa.me/994707109080" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<a class="float" style="bottom:84px;background:linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888)" href="https://instagram.com/as_beauty_center" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
 
 <script>
 const PHONE="994707109080";
@@ -231,6 +249,7 @@ pt:{demo:"Versão demonstrativa preparada para apresentação",navCta:"Agendar",
 h1:"Tudo para a sua beleza em <em>um só lugar</em>",heroP:"Cabelo, maquiagem, unhas, cosmetologia, laser, microblading, massagem e hijama. Profissionais experientes e pacotes especiais.",
 cta1:"✨ Encontre o serviço ideal",cta2:"Fale pelo WhatsApp",s1:"seguidores no Instagram",s2:"trabalhos publicados",s3:"linhas de serviço",
 o1tag:"🔥 Oferta limitada",o1h:"Pacote Cabelo + Maquiagem",o1b:"Aproveite a oferta",o2tag:"🎓 Matrículas abertas",o2h:"Curso de Manicure e Unhas",o2b:"Quero me inscrever",
+igH:"Veja nossos trabalhos no Instagram",igP:"Mais de 1.488 publicações de cabelo, maquiagem, unhas e muito mais, com 11,3 mil seguidores.",igB:"Seguir @as_beauty_center",
 svcEy:"Serviços",svcH:"O que podemos fazer por você?",svcP:"Escolha um serviço e a gente resolve o resto.",
 qEy:"Agendamento rápido",qH:"Vamos achar o serviço ideal em 30 segundos",qP:"Responda 3 perguntas. Nossa equipe fala com você no WhatsApp.",
 hwEy:"Como funciona",hwH:"Simples e rápido",hw1h:"Escolha",hw1p:"Indique o serviço e quando prefere vir.",hw2h:"Envie",hw2p:"Seu nome e número chegam ao salão.",hw3h:"Confirme",hw3p:"O salão combina o horário com você no WhatsApp.",
@@ -249,6 +268,7 @@ az:{demo:"Təqdimat üçün hazırlanmış demo versiya",navCta:"Qeydiyyat",eyeb
 h1:"Gözəlliyiniz üçün <em>hər şey</em> bir ünvanda",heroP:"Saç, makiyaj, dırnaq, kosmetologiya, lazer, microblading, masaj və hicamə. Peşəkar ustalar, xüsusi paketlər.",
 cta1:"✨ Sizə uyğun xidməti tapın",cta2:"WhatsApp ilə yazın",s1:"Instagram izləyici",s2:"paylaşılan iş",s3:"xidmət istiqaməti",
 o1tag:"🔥 Məhdud təklif",o1h:"Saç + Makiyaj paketi",o1b:"Fürsəti qaçırma",o2tag:"🎓 Qəbul davam edir",o2h:"Dırnaq ustalığı kursu",o2b:"Kursa yazıl",
+igH:"İşlərimizi Instagram-da izləyin",igP:"Saç, makiyaj, dırnaq və daha çox sahədə 1.488-dən çox paylaşım, 11,3 min izləyici.",igB:"@as_beauty_center izlə",
 svcEy:"Xidmətlər",svcH:"Sizin üçün nə edək?",svcP:"Xidmət seçin, qalanını biz həll edək.",
 qEy:"Sürətli qeydiyyat",qH:"Sizə uyğun xidməti 30 saniyəyə tapaq",qP:"3 sual cavablandırın. Ustamız sizinlə WhatsApp-da əlaqə saxlasın.",
 hwEy:"Necə işləyir",hwH:"Sadə və sürətli",hw1h:"Seçin",hw1p:"Xidməti və uyğun vaxtı qeyd edin.",hw2h:"Göndərin",hw2p:"Adınız və nömrənizlə sorğu salona çatır.",hw3h:"Təsdiqlənsin",hw3p:"Salon sizinlə WhatsApp-da vaxtı razılaşdırır.",
