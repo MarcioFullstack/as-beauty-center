@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>As Beauty Center | Salão de beleza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f3;--ink:#2a1d20;--mut:#7a6a6d;--rose:#b4566b;--rose2:#8f3b50;--gold:#c2995a;--card:#fff;--line:#ecdfdb;--wa:#1faa59}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1315;--ink:#f6ecea;--mut:#b9a5a8;--card:#271b1e;--line:#3a2a2e;--rose:#e28aa0;--rose2:#d9708a}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:12px}
+.sub{color:var(--mut);max-width:560px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:600 15px Inter,sans-serif;padding:14px 24px;border-radius:999px;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-rose{background:linear-gradient(135deg,var(--rose),var(--rose2));color:#fff;box-shadow:0 8px 22px -8px var(--rose2)}
+.btn-wa{background:var(--wa);color:#fff}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-size:19px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--gold));color:#fff;font-size:14px}
+.top .btn{padding:9px 16px;font-size:13px}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--mut);font:600 12px Inter;padding:8px 11px;cursor:pointer}
+.lang button.on{background:var(--rose);color:#fff}
+.right{display:flex;gap:8px;align-items:center}
+.demo{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:6px 12px}
+.hero{padding:48px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-80px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--rose) 28%,transparent),transparent 70%)}
+.hero h1{font-size:clamp(34px,8vw,60px);max-width:640px;margin-bottom:16px}
+.hero h1 em{color:var(--rose);font-style:italic}
+.hero p{color:var(--mut);max-width:480px;margin-bottom:26px;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.stats div b{display:block;font:500 28px 'Playfair Display',serif;color:var(--rose)}
+.stats div span{font-size:13px;color:var(--mut)}
+</style>
+<header class="top">
+  <div class="demo" data-t="demo"></div>
+  <div class="wrap">
+    <div class="logo"><b>AS</b>As Beauty Center</div>
+    <div class="right">
+      <div class="lang"><button id="lpt">PT</button><button id="laz">AZ</button></div>
+      <a class="btn btn-rose" href="#randevu" data-t="navCta"></a>
+    </div>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow" data-t="eyebrow"></div>
+    <h1 data-t="h1"></h1>
+    <p data-t="heroP"></p>
+    <div class="cta">
+      <a class="btn btn-rose" href="#randevu" data-t="cta1"></a>
+      <a class="btn btn-wa" href="https://wa.me/994707109080" target="_blank" rel="noopener" data-t="cta2"></a>
+    </div>
+    <div class="stats">
+      <div><b>11,3 mil</b><span data-t="s1"></span></div>
+      <div><b>1.488+</b><span data-t="s2"></span></div>
+      <div><b>8</b><span data-t="s3"></span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.offers{display:grid;gap:16px}
+@media(min-width:720px){.offers{grid-template-columns:1fr 1fr}}
+.offer{border-radius:22px;padding:26px;color:#fff}
+.offer.a{background:linear-gradient(135deg,#b4566b,#7d2f45)}
+.offer.b{background:linear-gradient(135deg,#2a1d20,#5b3a2a)}
+.offer .tag{display:inline-block;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:99px;font-size:12px;margin-bottom:14px}
+.offer h3{font-size:24px;margin-bottom:8px}
+.offer .price{font:500 40px 'Playfair Display',serif;margin:6px 0 14px}
+.offer .price s{font-size:18px;opacity:.6;margin-left:8px}
+.offer .btn{background:#fff;color:#2a1d20;padding:11px 20px}
+</style>
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="offers">
+      <div class="offer a">
+        <span class="tag" data-t="o1tag"></span>
+        <h3 data-t="o1h"></h3>
+        <div class="price">35 AZN</div>
+        <a class="btn" href="#randevu" data-pick="o1h" data-t="o1b"></a>
+      </div>
+      <div class="offer b">
+        <span class="tag" data-t="o2tag"></span>
+        <h3 data-t="o2h"></h3>
+        <div class="price">150 AZN<s>200 AZN</s></div>
+        <a class="btn" href="#randevu" data-pick="o2h" data-t="o2b"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(4,1fr)}}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 16px;text-align:left;cursor:pointer;font:inherit;color:inherit;transition:transform .2s,border-color .2s}
+.svc:hover{transform:translateY(-3px);border-color:var(--rose)}
+.svc .ic{font-size:28px;display:block;margin-bottom:10px}
+.svc b{display:block;font:500 18px 'Playfair Display',serif}
+.svc small{color:var(--mut);font-size:12.5px}
+</style>
+<section>
+  <div class="wrap">
+    <div class="eyebrow" data-t="svcEy"></div>
+    <h2 data-t="svcH"></h2>
+    <p class="sub" data-t="svcP"></p>
+    <div class="grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:0 20px 50px -30px rgba(120,40,60,.4)}
+.bar{height:5px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:22px}
+.bar i{display:block;height:100%;width:33%;background:linear-gradient(90deg,var(--rose),var(--gold));transition:width .35s}
+.q{font:500 22px 'Playfair Display',serif;margin-bottom:16px}
+.opts{display:grid;gap:10px}
+@media(min-width:600px){.opts.two{grid-template-columns:1fr 1fr}}
+.opt{padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:transparent;color:inherit;font:500 15px Inter,sans-serif;text-align:left;cursor:pointer}
+.opt:hover{border-color:var(--rose);background:color-mix(in srgb,var(--rose) 10%,transparent)}
+.f{display:grid;gap:12px;margin-bottom:16px}
+.f input{width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:16px Inter,sans-serif}
+.f input:focus{outline:2px solid var(--rose);border-color:transparent}
+.err{color:#c0392b;font-size:13px;min-height:18px;margin-bottom:8px}
+.back{background:none;border:0;color:var(--mut);cursor:pointer;font:14px Inter;margin-top:12px}
+.done{text-align:center;padding:10px 0}
+.done .big{font-size:46px}
+.rec{background:color-mix(in srgb,var(--gold) 14%,transparent);border-radius:16px;padding:14px 16px;margin:14px 0;text-align:left;font-size:14.5px}
+.fine{font-size:12px;color:var(--mut);margin-top:12px}
+</style>
+<section id="randevu" style="background:color-mix(in srgb,var(--rose) 6%,var(--bg))">
+  <div class="wrap" style="max-width:640px">
+    <div class="eyebrow" data-t="qEy"></div>
+    <h2 data-t="qH"></h2>
+    <p class="sub" data-t="qP"></p>
+    <div class="card">
+      <div class="bar"><i id="prog"></i></div>
+      <div id="step"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;gap:14px}
+@media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr)}}
+.st{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.st b{font:500 30px 'Playfair Display',serif;color:var(--gold)}
+.st h3{font-size:20px}
+.st p{color:var(--mut);font-size:14.5px;margin-top:6px}
+</style>
+<section>
+  <div class="wrap">
+    <div class="eyebrow" data-t="hwEy"></div>
+    <h2 data-t="hwH"></h2>
+    <div class="steps">
+      <div class="st"><b>01</b><h3 data-t="hw1h"></h3><p data-t="hw1p"></p></div>
+      <div class="st"><b>02</b><h3 data-t="hw2h"></h3><p data-t="hw2p"></p></div>
+      <div class="st"><b>03</b><h3 data-t="hw3h"></h3><p data-t="hw3p"></p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.panel{background:var(--ink);color:var(--bg);border-radius:26px;padding:26px}
+.panel h2{color:var(--bg)}
+.panel .sub{color:color-mix(in srgb,var(--bg) 65%,transparent)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.kpi{background:rgba(255,255,255,.08);border-radius:14px;padding:12px;text-align:center}
+.kpi b{display:block;font:500 24px 'Playfair Display',serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kpi span{font-size:11.5px;opacity:.7}
+.lead{background:rgba(255,255,255,.08);border-radius:14px;padding:14px;margin-bottom:10px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.lead b{display:block}
+.lead small{opacity:.7}
+.hot,.warm,.cold{color:#fff;font-size:11px;padding:3px 9px;border-radius:99px;margin-left:6px}
+.hot{background:#e0627a}.warm{background:#c2995a}.cold{background:#6b7c8f}
+.lead a{background:var(--wa);color:#fff;text-decoration:none;padding:8px 14px;border-radius:99px;font-size:13px;font-weight:600}
+</style>
+<section>
+  <div class="wrap">
+    <div class="panel">
+      <div class="eyebrow" data-t="pEy"></div>
+      <h2 data-t="pH"></h2>
+      <p class="sub" data-t="pP"></p>
+      <div class="kpis">
+        <div class="kpi"><b id="kTot">0</b><span data-t="k1"></span></div>
+        <div class="kpi"><b id="kHot">0</b><span data-t="k2"></span></div>
+        <div class="kpi"><b id="kTop">-</b><span data-t="k3"></span></div>
+      </div>
+      <div id="leads"></div>
+      <p class="fine" style="color:inherit;opacity:.6" data-t="pFine"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:44px 0 90px;border-top:1px solid var(--line);text-align:center;color:var(--mut);font-size:14px}
+footer .logo{justify-content:center;color:var(--ink);margin-bottom:10px}
+footer a{color:var(--rose);font-weight:600}
+.float{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--wa);color:#fff;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:26px;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="logo"><b>AS</b>As Beauty Center</div>
+    <p data-t="fSvc"></p>
+    <p style="margin-top:8px">WhatsApp: <a href="https://wa.me/994707109080" target="_blank" rel="noopener">+994 70 710 90 80</a></p>
+    <p style="margin-top:4px">Instagram: <a href="https://instagram.com/as_beauty_center" target="_blank" rel="noopener">@as_beauty_center</a></p>
+  </div>
+</footer>
+<a class="float" href="https://wa.me/994707109080" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<script>
+const PHONE="994707109080";
+const T={
+pt:{demo:"Versão demonstrativa preparada para apresentação",navCta:"Agendar",eyebrow:"Salão de beleza · Azerbaijão",
+h1:"Tudo para a sua beleza em <em>um só lugar</em>",heroP:"Cabelo, maquiagem, unhas, cosmetologia, laser, microblading, massagem e hijama. Profissionais experientes e pacotes especiais.",
+cta1:"✨ Encontre o serviço ideal",cta2:"Fale pelo WhatsApp",s1:"seguidores no Instagram",s2:"trabalhos publicados",s3:"linhas de serviço",
+o1tag:"🔥 Oferta limitada",o1h:"Pacote Cabelo + Maquiagem",o1b:"Aproveite a oferta",o2tag:"🎓 Matrículas abertas",o2h:"Curso de Manicure e Unhas",o2b:"Quero me inscrever",
+svcEy:"Serviços",svcH:"O que podemos fazer por você?",svcP:"Escolha um serviço e a gente resolve o resto.",
+qEy:"Agendamento rápido",qH:"Vamos achar o serviço ideal em 30 segundos",qP:"Responda 3 perguntas. Nossa equipe fala com você no WhatsApp.",
+hwEy:"Como funciona",hwH:"Simples e rápido",hw1h:"Escolha",hw1p:"Indique o serviço e quando prefere vir.",hw2h:"Envie",hw2p:"Seu nome e número chegam ao salão.",hw3h:"Confirme",hw3p:"O salão combina o horário com você no WhatsApp.",
+pEy:"Para a dona do salão",pH:"Todos os pedidos de clientes em um painel",pP:"Cada pedido é classificado automaticamente: quem espera resposta mais rápido e qual serviço tem mais procura. Os exemplos abaixo são fictícios; ao preencher o formulário acima, o seu pedido também aparece aqui.",
+k1:"Pedidos",k2:"Urgentes",k3:"Mais procurado",pFine:"Na versão completa, os pedidos chegam direto ao WhatsApp, e-mail e planilha do salão, com lembretes automáticos para clientes recorrentes.",
+fSvc:"Cabelo · Maquiagem · Unhas · Cosmetologia · Laser · Microblading · Massagem · Hijama",
+sv:[["Cabelo","💇‍♀️","Corte, coloração, mega hair, penteados"],["Maquiagem","💄","Dia a dia, noiva, festa"],["Unhas","💅","Manicure, pedicure, nail art"],["Cosmetologia","🧖‍♀️","Limpeza de pele e cuidados"],["Laser","✨","Depilação a laser"],["Microblading","🖌️","Sobrancelhas e cílios"],["Massagem","🌿","Massagem relaxante"],["Hijama","🫧","Sessão de hijama"]],
+when:["Hoje","Esta semana","Próxima semana","Só quero informações"],
+q1:"1. Qual serviço te interessa?",q2:"2. Quando você quer vir?",q3:"3. Como falamos com você?",back:"← Voltar",name:"Seu nome",phone:"Telefone: (00) 00000-0000",send:"Enviar",fine:"Seu número é usado apenas para o agendamento.",
+e1:"Digite seu nome, por favor.",e2:"Digite o número corretamente (mínimo 9 dígitos).",thanks:"Obrigada, ",doneP:"Seu pedido está pronto. Último passo: envie para o salão pelo WhatsApp para confirmar.",wa:"Enviar pelo WhatsApp",again:"Novo pedido",
+tips:{"Pacote Cabelo + Maquiagem":"O pacote custa 35 AZN, a melhor opção para se preparar para um evento.","Curso de Manicure e Unhas":"O curso custa 150 AZN (de 200 AZN), com prática e certificado.","Maquiagem":"O pacote Cabelo + Maquiagem custa 35 AZN, mais vantajoso que separado.","Cabelo":"O pacote Cabelo + Maquiagem custa 35 AZN, ideal para eventos.","Unhas":"Nossa profissional pode enviar modelos de formato e design."},
+tipDef:"Nossa equipe envia a melhor opção e o valor pelo WhatsApp.",hot:"Urgente",warm:"Quente",cold:"Frio",ex:"exemplo",reply:"Responder",
+wm:(n,s,w,p)=>`Olá! Escrevo pelo site do As Beauty Center.\nNome: ${n}\nServiço: ${s}\nQuando: ${w}\nTelefone: ${p}\nGostaria de agendar.`,
+rm:(n,s)=>`Olá ${n}! Aqui é o As Beauty Center. Recebemos seu pedido de ${s}. Podemos sugerir um horário?`},
+az:{demo:"Təqdimat üçün hazırlanmış demo versiya",navCta:"Qeydiyyat",eyebrow:"Gözəllik salonu · Azərbaycan",
+h1:"Gözəlliyiniz üçün <em>hər şey</em> bir ünvanda",heroP:"Saç, makiyaj, dırnaq, kosmetologiya, lazer, microblading, masaj və hicamə. Peşəkar ustalar, xüsusi paketlər.",
+cta1:"✨ Sizə uyğun xidməti tapın",cta2:"WhatsApp ilə yazın",s1:"Instagram izləyici",s2:"paylaşılan iş",s3:"xidmət istiqaməti",
+o1tag:"🔥 Məhdud təklif",o1h:"Saç + Makiyaj paketi",o1b:"Fürsəti qaçırma",o2tag:"🎓 Qəbul davam edir",o2h:"Dırnaq ustalığı kursu",o2b:"Kursa yazıl",
+svcEy:"Xidmətlər",svcH:"Sizin üçün nə edək?",svcP:"Xidmət seçin, qalanını biz həll edək.",
+qEy:"Sürətli qeydiyyat",qH:"Sizə uyğun xidməti 30 saniyəyə tapaq",qP:"3 sual cavablandırın. Ustamız sizinlə WhatsApp-da əlaqə saxlasın.",
+hwEy:"Necə işləyir",hwH:"Sadə və sürətli",hw1h:"Seçin",hw1p:"Xidməti və uyğun vaxtı qeyd edin.",hw2h:"Göndərin",hw2p:"Adınız və nömrənizlə sorğu salona çatır.",hw3h:"Təsdiqlənsin",hw3p:"Salon sizinlə WhatsApp-da vaxtı razılaşdırır.",
+pEy:"Salon sahibi üçün",pH:"Müştəri sorğuları bir paneldə",pP:"Hər sorğu avtomatik qiymətləndirilir: kim daha tez cavab gözləyir, hansı xidmətə tələb çoxdur. Aşağıdakı nümunələr demo məlumatdır, yuxarıdakı formanı doldurduqda sizin sorğunuz da burada görünəcək.",
+k1:"Sorğu",k2:"Təcili",k3:"Ən çox istənilən",pFine:"Tam versiyada sorğular salonun WhatsApp-ına, e-poçtuna və cədvəlinə avtomatik düşəcək, təkrar müştərilər üçün xatırlatmalar göndəriləcək.",
+fSvc:"Saç · Makiyaj · Dırnaq · Kosmetologiya · Lazer · Microblading · Masaj · Hicamə",
+sv:[["Saç","💇‍♀️","Kəsim, boya, qaynaq, topuz"],["Makiyaj","💄","Gündəlik, gəlin, axşam"],["Dırnaq","💅","Manikür, pedikür, dizayn"],["Kosmetologiya","🧖‍♀️","Üz təmizləmə, qulluq"],["Lazer","✨","Lazer epilyasiya"],["Microblading","🖌️","Qaş və kirpik"],["Masaj","🌿","Rahatlaşdırıcı masaj"],["Hicamə","🫧","Hicamə seansı"]],
+when:["Bu gün","Bu həftə","Növbəti həftə","Sadəcə məlumat istəyirəm"],
+q1:"1. Hansı xidmət maraqlandırır?",q2:"2. Nə vaxt gəlmək istəyirsiniz?",q3:"3. Sizinlə necə əlaqə saxlayaq?",back:"← Geri",name:"Adınız",phone:"Nömrə: 050 123 45 67",send:"Göndər",fine:"Nömrəniz yalnız qeydiyyat üçün istifadə olunur.",
+e1:"Zəhmət olmasa adınızı yazın.",e2:"Nömrəni düzgün yazın (ən azı 9 rəqəm).",thanks:"Təşəkkürlər, ",doneP:"Sorğunuz hazırdır. Son addım: təsdiq üçün WhatsApp-da salona göndərin.",wa:"WhatsApp-da göndər",again:"Yeni sorğu",
+tips:{"Saç + Makiyaj paketi":"Bu paket 35 AZN. Tədbirə hazırlıq üçün ən sərfəli seçimdir.","Dırnaq ustalığı kursu":"Kurs 150 AZN (200 AZN əvəzinə). Praktiki təcrübə və sertifikat verilir.","Makiyaj":"Saç + makiyaj paketi 35 AZN-dir, ayrı-ayrı almaqdan sərfəlidir.","Saç":"Saç + makiyaj paketi 35 AZN-dir, tədbir üçün ideal.","Dırnaq":"Ustamız forma və dizayn nümunələri göndərə bilər."},
+tipDef:"Ustamız sizə uyğun variantı və qiyməti WhatsApp-da göndərəcək.",hot:"Təcili",warm:"İsti",cold:"Soyuq",ex:"nümunə",reply:"Cavab ver",
+wm:(n,s,w,p)=>`Salam! As Beauty Center saytından yazıram.\nAd: ${n}\nXidmət: ${s}\nVaxt: ${w}\nNömrə: ${p}\nQeydiyyat etmək istəyirəm.`,
+rm:(n,s)=>`Salam ${n}! As Beauty Center-dən yazırıq. ${s} üçün sorğunuzu aldıq. Sizə uyğun vaxt təklif edək?`}
+};
+let L="pt";
+try{const x=localStorage.getItem("asb_lang");if(x==="az"||x==="pt")L=x}catch(e){}
+const t=k=>T[L][k];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let st={svc:"",when:"",whenIdx:0,name:"",phone:""},stepN=1;
+let leads=[
+ {name:"Aysel M.",phone:"+994 50 *** ** 21",svc:1,whenIdx:0,demo:true,svcName:["Pacote Cabelo + Maquiagem","Saç + Makiyaj paketi"]},
+ {name:"Nigar H.",phone:"+994 55 *** ** 74",whenIdx:1,demo:true,svcName:["Unhas","Dırnaq"]},
+ {name:"Leyla Ə.",phone:"+994 70 *** ** 08",whenIdx:2,demo:true,svcName:["Laser","Lazer"]}
+];
+try{const s=JSON.parse(localStorage.getItem("asb_leads")||"[]");if(Array.isArray(s))leads=s.concat(leads)}catch(e){}
+const svcOf=l=>l.svcName?l.svcName[L==="pt"?0:1]:l.svc;
+const whenOf=l=>T[L].when[l.whenIdx];
+const grade=l=>l.whenIdx===0?["hot",t("hot")]:l.whenIdx<=2?["warm",t("warm")]:["cold",t("cold")];
+
+function applyText(){
+ document.documentElement.lang=L==="pt"?"pt-BR":"az";
+ document.querySelectorAll("[data-t]").forEach(e=>e.innerHTML=t(e.dataset.t));
+ document.getElementById("lpt").classList.toggle("on",L==="pt");
+ document.getElementById("laz").classList.toggle("on",L==="az");
+ document.getElementById("svcGrid").innerHTML=t("sv").map(s=>`<button class="svc" data-svc="${esc(s[0])}"><span class="ic">${s[1]}</span><b>${esc(s[0])}</b><small>${esc(s[2])}</small></button>`).join("");
+ document.querySelectorAll("#svcGrid [data-svc]").forEach(b=>b.onclick=()=>pick(b.dataset.svc,true));
+ render();renderLeads();
+}
+function pick(name,scroll){st.svc=name;stepN=2;render();if(scroll)document.getElementById("randevu").scrollIntoView({behavior:"smooth"})}
+document.querySelectorAll("[data-pick]").forEach(b=>b.addEventListener("click",()=>pick(t(b.dataset.pick),false)));
+document.getElementById("lpt").onclick=()=>setLang("pt");
+document.getElementById("laz").onclick=()=>setLang("az");
+function setLang(x){L=x;try{localStorage.setItem("asb_lang",x)}catch(e){};st.svc="";if(stepN<4)stepN=1;applyText()}
+
+function render(){
+ const el=document.getElementById("step"),pg=document.getElementById("prog");
+ pg.style.width=(stepN>=4?100:stepN*33.3)+"%";
+ if(stepN===1){
+  el.innerHTML=`<div class="q">${t("q1")}</div><div class="opts two">${t("sv").map(s=>`<button class="opt" data-s="${esc(s[0])}">${s[1]} ${esc(s[0])}</button>`).join("")}</div>`;
+  el.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{st.svc=b.dataset.s;stepN=2;render()});
+ }else if(stepN===2){
+  el.innerHTML=`<div class="q">${t("q2")}</div><div class="opts">${t("when").map((w,i)=>`<button class="opt" data-w="${i}">${esc(w)}</button>`).join("")}</div><button class="back" id="bk">${t("back")}</button>`;
+  el.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{st.whenIdx=+b.dataset.w;stepN=3;render()});
+  document.getElementById("bk").onclick=()=>{stepN=1;render()};
+ }else if(stepN===3){
+  el.innerHTML=`<div class="q">${t("q3")}</div><div class="f"><input id="nm" placeholder="${esc(t("name"))}" autocomplete="name" value="${esc(st.name)}"><input id="ph" type="tel" inputmode="tel" placeholder="${esc(t("phone"))}" autocomplete="tel" value="${esc(st.phone)}"></div><div class="err" id="er"></div><button class="btn btn-rose" style="width:100%" id="go">${t("send")}</button><button class="back" id="bk">${t("back")}</button><p class="fine">${t("fine")}</p>`;
+  document.getElementById("bk").onclick=()=>{stepN=2;render()};
+  document.getElementById("go").onclick=()=>{
+   st.name=document.getElementById("nm").value.trim();st.phone=document.getElementById("ph").value.trim();
+   if(st.name.length<2){document.getElementById("er").textContent=t("e1");return}
+   if(st.phone.replace(/\D/g,"").length<9){document.getElementById("er").textContent=t("e2");return}
+   leads.unshift({name:st.name,phone:st.phone,svcName:[svcIn("pt"),svcIn("az")],whenIdx:st.whenIdx});
+   try{localStorage.setItem("asb_leads",JSON.stringify(leads.filter(l=>!l.demo)))}catch(e){}
+   stepN=4;render();renderLeads();
+  };
+ }else{
+  const txt=encodeURIComponent(t("wm")(st.name,st.svc,t("when")[st.whenIdx],st.phone));
+  el.innerHTML=`<div class="done"><div class="big">🎉</div><h3 style="font-size:26px;margin:8px 0">${t("thanks")}${esc(st.name)}!</h3><p style="color:var(--mut)">${t("doneP")}</p><div class="rec">💡 ${esc(t("tips")[st.svc]||t("tipDef"))}</div><a class="btn btn-wa" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/${PHONE}?text=${txt}">${t("wa")}</a><button class="back" id="again">${t("again")}</button></div>`;
+  document.getElementById("again").onclick=()=>{st={svc:"",when:"",whenIdx:0,name:"",phone:""};stepN=1;render()};
+ }
+}
+function svcIn(lang){const cur=T[L].sv.findIndex(s=>s[0]===st.svc);if(cur>=0)return T[lang].sv[cur][0];
+ const ks=["o1h","o2h"];const k=ks.find(k=>T[L][k]===st.svc);return k?T[lang][k]:st.svc}
+function renderLeads(){
+ document.getElementById("leads").innerHTML=leads.map(l=>{const g=grade(l);
+  return `<div class="lead"><div><b>${esc(l.name)}<span class="${g[0]}">${g[1]}</span></b><small>${esc(svcOf(l))} · ${esc(whenOf(l))} · ${esc(l.phone)}</small></div>${l.demo?`<small>${t("ex")}</small>`:`<a href="https://wa.me/${PHONE}?text=${encodeURIComponent(t("rm")(l.name,svcOf(l)))}" target="_blank" rel="noopener">${t("reply")}</a>`}</div>`}).join("");
+ document.getElementById("kTot").textContent=leads.length;
+ document.getElementById("kHot").textContent=leads.filter(l=>l.whenIdx===0).length;
+ const c={};leads.forEach(l=>{const k=svcOf(l);c[k]=(c[k]||0)+1});
+ const top=Object.entries(c).sort((a,b)=>b[1]-a[1])[0];
+ document.getElementById("kTop").textContent=top?top[0].split(" ")[0]:"-";
+}
+applyText();
+</script>
+</body>
+</html>
